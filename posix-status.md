@@ -14,7 +14,7 @@ C11/C17 headers provided by djgpp-lib:
 * [[limits.h|limits-h-status]]
 * [[locale.h|locale-h-status]]
 * [[math.h|math-h-status]]
-* setjmp.h
+* [[setjmp.h|setjmp-h-status]]
 * signal.h
 * stdarg.h
 * stdbool.h

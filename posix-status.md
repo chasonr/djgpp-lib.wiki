@@ -13,7 +13,7 @@ C11/C17 headers provided by djgpp-lib:
 * inttypes.h -- complete
 * [[limits.h|limits-h-status]]
 * [[locale.h|locale-h-status]]
-* math.h
+* [[math.h|math-h-status]]
 * setjmp.h
 * signal.h
 * stdarg.h

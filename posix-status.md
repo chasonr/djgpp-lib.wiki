@@ -7,7 +7,7 @@ C11/C17 headers provided by djgpp-lib:
 * assert.h -- complete
 * complex.h -- complete
 * [[ctype.h|ctype-h-status]]
-* errno.h
+* [[errno.h|errno-h-status]]
 * fenv.h
 * float.h
 * inttypes.h

@@ -1,0 +1,1 @@
+setjmp.h provides the C11/C17 symbols `jmp_buf`, `setjmp` and `longjmp`, and the SuSv4 symbols `sigsetjmp` and `siglongjmp`. It does not provide the obsolescent symbols `_setjmp` and `_longjmp`.

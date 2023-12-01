@@ -8,7 +8,7 @@ C11/C17 headers provided by djgpp-lib:
 * complex.h -- complete
 * [[ctype.h|ctype-h-status]]
 * [[errno.h|errno-h-status]]
-* fenv.h
+* [[fenv.h|fenv-h-status]]
 * float.h
 * inttypes.h
 * limits.h

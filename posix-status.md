@@ -10,8 +10,8 @@ C11/C17 headers provided by djgpp-lib:
 * [[errno.h|errno-h-status]]
 * [[fenv.h|fenv-h-status]]
 * [[float.h|float-h-status]]
-* inttypes.h
-* limits.h
+* inttypes.h -- complete
+* [[limits.h|limits-h-status]]
 * locale.h
 * math.h
 * setjmp.h

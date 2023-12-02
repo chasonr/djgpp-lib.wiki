@@ -16,11 +16,8 @@ C11/C17 headers provided by djgpp-lib:
 * [[math.h|math-h-status]]
 * [[setjmp.h|setjmp-h-status]]
 * [[signal.h|signal-h-status]]
-* stdarg.h
-* stdbool.h
-* stddef.h
-* stdint.h
-* stdio.h
+* stdint.h -- complete
+* [[stdio.h|stdio-h-status]]
 * stdlib.h
 * string.h
 * time.h
@@ -32,6 +29,9 @@ Headers provided by GCC:
 
 * iso646.h
 * stdalign.h (new to C11)
+* stdarg.h
+* stdbool.h
+* stddef.h
 * stdnoreturn.h (new to C11)
 * tgmath.h
 

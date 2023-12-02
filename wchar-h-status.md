@@ -24,6 +24,7 @@ SuSv4 specifies these symbols as obsolescent features provided in wchar.h.  djgp
 
 wchar.h does not provide the following symbols required by SuSv4:
 
+* `locale_t`
 * `mbsnrtowcs`
 * `open_wmemstream`
 * `wcpcpy`

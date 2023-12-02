@@ -10,6 +10,7 @@ time.h provides the following symbols required by SuSv4:
 * `gmtime_r`
 * `localtime_r`
 * `tzset`
+* `tzname`
 
 time.h does not provide the following symbols required by SuSv4:
 
@@ -38,3 +39,5 @@ time.h does not provide the following symbols required by SuSv4:
 * `timer_getoverrun`
 * `timer_gettime`
 * `timer_settime`
+* `daylight`
+* `timezone`

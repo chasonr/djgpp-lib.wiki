@@ -42,31 +42,32 @@ C11 headers not provided:
 
 SuSv4 headers provided by djgpp-lib:
 
-* dirent.h
-* dlfcn.h
-* fcntl.h
-* fnmatch.h
-* ftw.h
-* glob.h
-* grp.h
-* netinet/in.h
-* pwd.h
-* regex.h
-* search.h
-* strings.h
-* sys/mman.h
-* sys/resource.h
-* sys/stat.h
-* sys/statvfs.h
-* sys/time.h
-* sys/times.h
-* sys/types.h
-* sys/uio.h
-* sys/utsname.h
-* sys/wait.h
-* termios.h
-* unistd.h
-* utime.h
+* [[dirent.h|dirent.h status]]
+* [[dlfcn.h|dlfcn.h status]]
+* [[fcntl.h|fcntl.h status]]
+* [[fnmatch.h|fnmatch.h status]]
+* [[ftw.h|ftw.h status]]
+* [[glob.h|glob.h status]]
+* [[grp.h|grp.h status]]
+* [[netinet/in.h|netinet/in.h status]]
+* [[pwd.h|pwd.h status]]
+* [[regex.h|regex.h status]]
+* [[search.h|search.h status]]
+* [[strings.h|strings.h status]]
+* [[sys/mman.h|sys/mman.h status]]
+* [[sys/resource.h|sys/resource.h status]]
+* [[sys/stat.h|sys/stat.h status]]
+* [[sys/statvfs.h|sys/statvfs.h status]]
+* [[sys/time.h|sys/time.h status]]
+* [[sys/times.h|sys/times.h status]]
+* [[sys/types.h|sys/types.h status]]
+* [[sys/uio.h|sys/uio.h status]]
+* [[sys/utsname.h|sys/utsname.h status]]
+* [[sys/wait.h|sys/wait.h status]]
+* [[termios.h|termios.h status]]
+* [[unistd.h|unistd.h status]]
+* [[utime.h|utime.h status]]
+
 
 SuSv4 headers not provided:
 

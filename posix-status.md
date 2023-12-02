@@ -21,8 +21,8 @@ C11/C17 headers provided by djgpp-lib:
 * [[stdlib.h|stdlib-h-status]]
 * [[string.h|string-h-status]]
 * [[time.h|time-h-status]]
-* uchar.h (new to C11)
-* wchar.h
+* uchar.h (new to C11) -- complete
+* [[wchar.h|wchar-h-status]]
 * wctype.h
 
 Headers provided by GCC:

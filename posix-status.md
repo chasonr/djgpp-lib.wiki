@@ -20,7 +20,7 @@ C11/C17 headers provided by djgpp-lib:
 * [[stdio.h|stdio-h-status]]
 * [[stdlib.h|stdlib-h-status]]
 * [[string.h|string-h-status]]
-* time.h
+* [[time.h|time-h-status]]
 * uchar.h (new to C11)
 * wchar.h
 * wctype.h

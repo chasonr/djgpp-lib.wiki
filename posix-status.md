@@ -23,7 +23,7 @@ C11/C17 headers provided by djgpp-lib:
 * [[time.h|time-h-status]]
 * uchar.h (new to C11) -- complete
 * [[wchar.h|wchar-h-status]]
-* wctype.h
+* [[wctype.h|wctype-h-status]]
 
 Headers provided by GCC:
 

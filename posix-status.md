@@ -19,7 +19,7 @@ C11/C17 headers provided by djgpp-lib:
 * stdint.h -- complete
 * [[stdio.h|stdio-h-status]]
 * [[stdlib.h|stdlib-h-status]]
-* string.h
+* [[string.h|string-h-status]]
 * time.h
 * uchar.h (new to C11)
 * wchar.h

@@ -1,0 +1,1 @@
+search.h does not declare the VISIT enumeration, nor the functions `tdelete`, `tfind`, `tsearch` and `twalk`.

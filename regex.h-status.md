@@ -1,0 +1,1 @@
+regex.h does not define the type `size_t`. It uses this type, and therefore cannot be included unless another header that defines `size_t` is included first. It provides all other specified symbols.

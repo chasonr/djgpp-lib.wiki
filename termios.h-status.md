@@ -1,0 +1,31 @@
+termios.h lacks the following symbols specified in SuSv4:
+
+* `IXANY`
+* `ONOCR`
+* `ONLRET`
+* `OFDEL`
+* `OFILL`
+* `NLDLY`
+* `NL0`
+* `NL1`
+* `CRDLY`
+* `CR0`
+* `CR1`
+* `CR2`
+* `CR3`
+* `TABDLY`
+* `TAB0`
+* `TAB1`
+* `TAB2`
+* `TAB3`
+* `BSDLY`
+* `BS0`
+* `BS1`
+* `VTDLY`
+* `VT0`
+* `VT1`
+* `FFDLY`
+* `FF0`
+* `FF1`
+* `pid_t`
+* `tcgetsid`

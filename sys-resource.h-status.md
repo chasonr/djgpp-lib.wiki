@@ -1,0 +1,1 @@
+sys/resource.h lacks the constants `PRIO_PROCESS`, `PRIO_PGRP`, `PRIO_USER` and `RLIMIT_AS`, and the functions `getpriority` and `setpriority`.

@@ -1,4 +1,4 @@
-The `stat` structure lacks the members `st_atim`, `st_mtim`, `st_ctim` and `st_blocks`. It does include the members `st_atime`, `st_mtime and `st_ctime`; these are supposed to be macros for `st_atim.tv_sec`, `st_mtim.tv_sec` and `st_ctim.tv_sec`.
+The `stat` structure lacks the members `st_atim`, `st_mtim`, `st_ctim` and `st_blocks`. It does include the members `st_atime`, `st_mtime` and `st_ctime`; these are supposed to be macros for `st_atim.tv_sec`, `st_mtim.tv_sec` and `st_ctim.tv_sec`.
 
 sys/stat.h does not define the `timespec` structure.
 

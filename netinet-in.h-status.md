@@ -1,0 +1,1 @@
+netinet/in.h defines nothing relating to network access. It only declares the functions `htonl`, `ntohl`, `htons` and `ntohs`.

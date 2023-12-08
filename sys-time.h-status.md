@@ -1,0 +1,1 @@
+sys/time.h does not declare the type `suseconds_t` or the constant `ITIMER_VIRTUAL`.

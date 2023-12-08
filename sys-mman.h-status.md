@@ -1,0 +1,1 @@
+sys/mman.h provides only the `mprotect` function and the constants `PROT_NONE`, `PROT_READ`, `PROT_WRITE` and `PROT_EXEC`.

@@ -1,0 +1,1 @@
+sys/statvfs.h does not define the types `fsblkcnt_t` and `fsfilcnt_t`. It does use these types, and so it cannot be included without including sys/types.h first.

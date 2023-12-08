@@ -1,0 +1,1 @@
+grp.h does not define the `size_t` type, nor the functions `getgrgid_r` and `getgrnam_r`.

@@ -1,0 +1,1 @@
+strings.h is merely a synonym for string.h. It defines none of the symbols required in SuSv4, except for the `size_t` type (which is defined in string.h).

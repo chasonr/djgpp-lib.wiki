@@ -43,11 +43,11 @@ C11 headers not provided:
 SuSv4 headers provided by djgpp-lib:
 
 * [[dirent.h|dirent.h status]]
-* [[dlfcn.h|dlfcn.h status]]
+* dlfcn.h -- complete
 * [[fcntl.h|fcntl.h status]]
-* [[fnmatch.h|fnmatch.h status]]
+* fnmatch.h -- complete
 * [[ftw.h|ftw.h status]]
-* [[glob.h|glob.h status]]
+* glob.h -- complete
 * [[grp.h|grp.h status]]
 * [[netinet/in.h|netinet/in.h status]]
 * [[pwd.h|pwd.h status]]
@@ -59,14 +59,14 @@ SuSv4 headers provided by djgpp-lib:
 * [[sys/stat.h|sys/stat.h status]]
 * [[sys/statvfs.h|sys/statvfs.h status]]
 * [[sys/time.h|sys/time.h status]]
-* [[sys/times.h|sys/times.h status]]
+* sys/times.h -- complete
 * [[sys/types.h|sys/types.h status]]
-* [[sys/uio.h|sys/uio.h status]]
-* [[sys/utsname.h|sys/utsname.h status]]
+* sys/uio.h -- complete
+* sys/utsname.h -- complete
 * [[sys/wait.h|sys/wait.h status]]
 * [[termios.h|termios.h status]]
 * [[unistd.h|unistd.h status]]
-* [[utime.h|utime.h status]]
+* utime.h -- complete
 
 
 SuSv4 headers not provided:

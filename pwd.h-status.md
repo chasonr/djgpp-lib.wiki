@@ -1,0 +1,1 @@
+pwd.h does not define `size_t`, nor the functions `getpwnam_r` and `getpwuid_r`.
